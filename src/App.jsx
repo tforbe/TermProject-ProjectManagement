@@ -49,8 +49,8 @@ function App() {
           boxShadow: '0 2px 4px rgba(0,0,0,0.1)'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-            <img src={Logo} alt="ProjectHub Logo" style={{ height: '42px', width: 'auto', borderRadius: '4px' }} />
-            <span style={{ fontSize: '1.3rem', fontWeight: 'bold', letterSpacing: '0.5px' }}>ProjectHub</span>
+            <img src={Logo} alt="projectManagement Logo" style={{ height: '42px', width: 'auto', borderRadius: '4px' }} />
+            <span style={{ fontSize: '1.3rem', fontWeight: 'bold', letterSpacing: '0.5px' }}>projectManagement</span>
           </div>
 
           <ul style={{ display: 'flex', alignItems: 'center', listStyle: 'none', gap: '18px', margin: 0, padding: 0 }}>

@@ -15,7 +15,7 @@ app.use(cors());
 app.use(express.json());
 
 app.get('/', (req, res) => {
-    res.json({ message: "Project Hub API"});
+    res.json({ message: "Project Management API"});
 });
 
 

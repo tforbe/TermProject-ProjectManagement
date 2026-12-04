@@ -23,8 +23,8 @@ useEffect(() => {
 return (
     <div style={{ padding: '15px', color: '#1e293b' }}>
     <div style={{ textAlign: 'center', marginBottom: '35px', padding: '30px', backgroundColor: '#ffffff', borderRadius: '8px', boxShadow: '0 2px 6px rgba(0,0,0,0.06)' }}>
-        <img src={Logo} alt="ProjectHub Logo" style={{ height: '70px', marginBottom: '12px', borderRadius: '8px' }} />
-        <h1 style={{ margin: '0 0 10px 0', color: '#3f51b5' }}>Project Hub</h1>
+        <img src={Logo} alt="projectManagement Logo" style={{ height: '70px', marginBottom: '12px', borderRadius: '8px' }} />
+        <h1 style={{ margin: '0 0 10px 0', color: '#3f51b5' }}>Project Management</h1>
         <p style={{ fontSize: '1.05rem', color: '#475569', maxWidth: '600px', margin: '0 auto 20px auto' }}>
             A collaborative full-stack platform for tracking team projects, milestones, and deliverables.
         </p>

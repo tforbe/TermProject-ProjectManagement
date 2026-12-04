@@ -16,6 +16,6 @@ it('renders the Home page', () => {
         <Home user={null} />
     </BrowserRouter>
     );
-    expect(screen.getByText(/Project Hub/i)).toBeTruthy();
+    expect(screen.getByText(/Project Management/i)).toBeTruthy();
 });
 });
